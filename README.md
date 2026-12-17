@@ -91,3 +91,7 @@ Floating rules match an app ID or window class (`org.gnome.Calculator`), or part
 | `prefs.js` | Preferences window |
 
 Tlingly is an independent project and is not affiliated with Hyprland or GNOME.
+
+## License
+
+[GPL-3.0](LICENSE)
