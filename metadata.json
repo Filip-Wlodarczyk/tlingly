@@ -1,0 +1,10 @@
+{
+  "uuid": "tlingly@fwcreations",
+  "name": "Tlingly",
+  "description": "Hyprland-style dynamic tiling for GNOME: dwindle layout, gaps, gradient borders and smooth bezier animations.\n\nBy FWcreations.",
+  "version": 1,
+  "version-name": "1.0.0",
+  "shell-version": ["50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.tlingly",
+  "url": "https://github.com/Filip-Wlodarczyk/tlingly"
+}

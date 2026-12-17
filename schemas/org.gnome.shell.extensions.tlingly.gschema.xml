@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.tlingly" path="/org/gnome/shell/extensions/tlingly/">
+    <key name="gaps-in" type="i"><default>5</default><summary>Odstęp między oknami (na stronę)</summary></key>
+    <key name="gaps-out" type="i"><default>20</default><summary>Odstęp od krawędzi ekranu</summary></key>
+    <key name="border-width" type="i"><default>2</default><summary>Grubość obramowania</summary></key>
+    <key name="border-radius" type="i"><default>12</default><summary>Zaokrąglenie obramowania</summary></key>
+    <key name="active-color-1" type="s"><default>'rgba(51,204,255,0.93)'</default><summary>Kolor aktywnego obramowania 1</summary></key>
+    <key name="active-color-2" type="s"><default>'rgba(0,255,153,0.93)'</default><summary>Kolor aktywnego obramowania 2</summary></key>
+    <key name="gradient-angle" type="i"><default>45</default><summary>Kąt gradientu</summary></key>
+    <key name="inactive-color" type="s"><default>'rgba(89,89,89,0.67)'</default><summary>Kolor nieaktywnego obramowania</summary></key>
+    <key name="show-borders" type="b"><default>true</default><summary>Pokazuj obramowania</summary></key>
+    <key name="animations" type="b"><default>true</default><summary>Animacje</summary></key>
+    <key name="animation-duration" type="i"><default>480</default><summary>Czas animacji okien (ms)</summary></key>
+    <key name="animation-curve" type="s"><default>'easeOutQuint'</default><summary>Krzywa animacji</summary></key>
+    <key name="open-animation" type="b"><default>true</default><summary>Animacja otwierania (popin)</summary></key>
+    <key name="popin-scale" type="d"><default>0.8</default><summary>Skala startowa popin</summary></key>
+    <key name="force-split" type="i"><default>0</default><summary>0 = za kursorem, 1 = zawsze lewo/góra, 2 = zawsze prawo/dół</summary></key>
+    <key name="split-width-multiplier" type="d"><default>1.0</default><summary>Mnożnik szerokości przy wyborze podziału</summary></key>
+    <key name="smart-gaps" type="b"><default>false</default><summary>Brak odstępów i ramki przy jednym oknie</summary></key>
+    <key name="resize-step" type="i"><default>50</default><summary>Krok zmiany rozmiaru (px)</summary></key>
+    <key name="float-rules" type="as"><default>['org.gnome.Calculator', 'gnome-calculator', 'org.gnome.Characters', 'pavucontrol', 'org.pulseaudio.pavucontrol', 'nm-connection-editor', 'blueman-manager', 'zenity', 'title:Picture-in-Picture', 'title:Obraz w obrazie']</default><summary>Reguły okien pływających</summary></key>
+    <key name="terminal" type="s"><default>''</default><summary>Polecenie terminala (puste = automatycznie)</summary></key>
+    <key name="manage-conflicts" type="b"><default>true</default><summary>Wyłączaj kolidujące skróty GNOME na czas działania</summary></key>
+    <key name="saved-conflicts" type="s"><default>''</default><summary>Zapisane oryginalne skróty (wewnętrzne)</summary></key>
+    <key name="kb-focus-left" type="as"><default><![CDATA[['<Super>Left']]]></default><summary>Fokus w lewo</summary></key>
+    <key name="kb-focus-right" type="as"><default><![CDATA[['<Super>Right']]]></default><summary>Fokus w prawo</summary></key>
+    <key name="kb-focus-up" type="as"><default><![CDATA[['<Super>Up']]]></default><summary>Fokus w górę</summary></key>
+    <key name="kb-focus-down" type="as"><default><![CDATA[['<Super>Down']]]></default><summary>Fokus w dół</summary></key>
+    <key name="kb-move-left" type="as"><default><![CDATA[['<Super><Shift>Left']]]></default><summary>Przesuń okno w lewo</summary></key>
+    <key name="kb-move-right" type="as"><default><![CDATA[['<Super><Shift>Right']]]></default><summary>Przesuń okno w prawo</summary></key>
+    <key name="kb-move-up" type="as"><default><![CDATA[['<Super><Shift>Up']]]></default><summary>Przesuń okno w górę</summary></key>
+    <key name="kb-move-down" type="as"><default><![CDATA[['<Super><Shift>Down']]]></default><summary>Przesuń okno w dół</summary></key>
+    <key name="kb-resize-left" type="as"><default><![CDATA[['<Super><Control>Left']]]></default><summary>Zwęź okno</summary></key>
+    <key name="kb-resize-right" type="as"><default><![CDATA[['<Super><Control>Right']]]></default><summary>Poszerz okno</summary></key>
+    <key name="kb-resize-up" type="as"><default><![CDATA[['<Super><Control>Up']]]></default><summary>Zmniejsz wysokość</summary></key>
+    <key name="kb-resize-down" type="as"><default><![CDATA[['<Super><Control>Down']]]></default><summary>Zwiększ wysokość</summary></key>
+    <key name="kb-toggle-float" type="as"><default><![CDATA[['<Super>v']]]></default><summary>Przełącz pływające okno</summary></key>
+    <key name="kb-toggle-split" type="as"><default><![CDATA[['<Super>j']]]></default><summary>Przełącz kierunek podziału</summary></key>
+    <key name="kb-toggle-maximize" type="as"><default><![CDATA[['<Super>f']]]></default><summary>Maksymalizuj (monocle)</summary></key>
+    <key name="kb-toggle-fullscreen" type="as"><default><![CDATA[['<Super><Shift>f']]]></default><summary>Pełny ekran</summary></key>
+    <key name="kb-close-window" type="as"><default><![CDATA[['<Super>q']]]></default><summary>Zamknij okno</summary></key>
+    <key name="kb-launch-terminal" type="as"><default><![CDATA[['<Super>Return']]]></default><summary>Uruchom terminal</summary></key>
+    <key name="kb-balance" type="as"><default><![CDATA[['<Super><Shift>b']]]></default><summary>Wyrównaj proporcje</summary></key>
+    <key name="kb-workspace-1" type="as"><default><![CDATA[['<Super>1']]]></default><summary>Przejdź do obszaru 1</summary></key>
+    <key name="kb-move-to-workspace-1" type="as"><default><![CDATA[['<Super><Shift>1']]]></default><summary>Przenieś okno na obszar 1</summary></key>
+    <key name="kb-workspace-2" type="as"><default><![CDATA[['<Super>2']]]></default><summary>Przejdź do obszaru 2</summary></key>
+    <key name="kb-move-to-workspace-2" type="as"><default><![CDATA[['<Super><Shift>2']]]></default><summary>Przenieś okno na obszar 2</summary></key>
+    <key name="kb-workspace-3" type="as"><default><![CDATA[['<Super>3']]]></default><summary>Przejdź do obszaru 3</summary></key>
+    <key name="kb-move-to-workspace-3" type="as"><default><![CDATA[['<Super><Shift>3']]]></default><summary>Przenieś okno na obszar 3</summary></key>
+    <key name="kb-workspace-4" type="as"><default><![CDATA[['<Super>4']]]></default><summary>Przejdź do obszaru 4</summary></key>
+    <key name="kb-move-to-workspace-4" type="as"><default><![CDATA[['<Super><Shift>4']]]></default><summary>Przenieś okno na obszar 4</summary></key>
+    <key name="kb-workspace-5" type="as"><default><![CDATA[['<Super>5']]]></default><summary>Przejdź do obszaru 5</summary></key>
+    <key name="kb-move-to-workspace-5" type="as"><default><![CDATA[['<Super><Shift>5']]]></default><summary>Przenieś okno na obszar 5</summary></key>
+    <key name="kb-workspace-6" type="as"><default><![CDATA[['<Super>6']]]></default><summary>Przejdź do obszaru 6</summary></key>
+    <key name="kb-move-to-workspace-6" type="as"><default><![CDATA[['<Super><Shift>6']]]></default><summary>Przenieś okno na obszar 6</summary></key>
+    <key name="kb-workspace-7" type="as"><default><![CDATA[['<Super>7']]]></default><summary>Przejdź do obszaru 7</summary></key>
+    <key name="kb-move-to-workspace-7" type="as"><default><![CDATA[['<Super><Shift>7']]]></default><summary>Przenieś okno na obszar 7</summary></key>
+    <key name="kb-workspace-8" type="as"><default><![CDATA[['<Super>8']]]></default><summary>Przejdź do obszaru 8</summary></key>
+    <key name="kb-move-to-workspace-8" type="as"><default><![CDATA[['<Super><Shift>8']]]></default><summary>Przenieś okno na obszar 8</summary></key>
+    <key name="kb-workspace-9" type="as"><default><![CDATA[['<Super>9']]]></default><summary>Przejdź do obszaru 9</summary></key>
+    <key name="kb-move-to-workspace-9" type="as"><default><![CDATA[['<Super><Shift>9']]]></default><summary>Przenieś okno na obszar 9</summary></key>
+  </schema>
+</schemalist>
